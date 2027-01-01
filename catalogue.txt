@@ -139,3 +139,13 @@ fichier	CD	reseau.sipk	217590477	1ad984d3bb9ec82b3f31887e58ea307d5d4563e642402aa
 fichier	CD	lieux.bin	651759	040d1e99cc7f77dde52b15a39861ccf989596866ac60c3a18f8496bf6d34b390	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-lieux.bin
 fichier	CD	contraintes.bin	1552884	c445a3a09e05826334cba09f920635aaf661e334831a961c28cfa2e0968d20fa	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-contraintes.bin
 fichier	CD	alertes.bin	13626	7a5affba4fb8c3e91bfafbedaf3e73e85b9ae3d41a61b374a6b5f2dbe008b45d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-alertes.bin
+pays	MR	Mauritanie	2027-01-01
+fichier	MR	carte.mbtiles	34357248	95c05ab2a54d978728efeae2b98ce60e618b7bd6981b041d4d804508f071f3b0	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-carte.mbtiles
+fichier	MR	fond.mbtiles	15941632	c7c8747bae705c712175ac690716cd958330d524d8703b1865d292dd7967c3f2	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-fond.mbtiles
+fichier	MR	detail.mbtiles	49897472	89c84a375e460d23bd4bf97c1532cc7e5090c14878ebe151852886e85d131e11	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-detail.mbtiles
+fichier	MR	courbes.mbtiles	18399232	278b30b59ebe6a12dfe2772dd6b3fea76ff95a996df66b0b6c3eb5ce962c1df3	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-courbes.mbtiles
+fichier	MR	image.mbtiles	34852864	0bb802054fe1af703611c49bd0d6df1a61d6b939f6a1c9eba6468a8155ba0904	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-image.mbtiles
+fichier	MR	reseau.sipk	16983254	779a327bd533b3c602ec67901c63dbef1132a6b803aac9228d4d6957b5081809	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-reseau.sipk
+fichier	MR	lieux.bin	136890	862bc53c6231d73139f2d27fa36ef28e52b5881c347d7fd80c1f4f45f3aa8b7d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-lieux.bin
+fichier	MR	contraintes.bin	967837	a397c54e02ac4fc05670c3e365eaf410cce180425a4085e55dd8e25773208a87	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-contraintes.bin
+fichier	MR	alertes.bin	892	31f3ef2adb193315dce8d558010f7ff6c2bbd12388e8782dded4cf97d76af795	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-alertes.bin
