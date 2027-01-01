@@ -159,3 +159,13 @@ fichier	NE	reseau.sipk	62206717	ae78342d2c4014e50640e2d42cbffe3b7e03c0fa4ea8f4ab
 fichier	NE	lieux.bin	415926	d893dafcb7235f71a50d351dd4af6e9c61b808e8576cd12987b84360e169f9f3	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-lieux.bin
 fichier	NE	contraintes.bin	1788101	70ec266ab6493f8e6aa3d4f212fd0d93641988e12d041e5c6be7e5e7211c2f43	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-contraintes.bin
 fichier	NE	alertes.bin	2598	efb79f9334830af2e64307aef3d920aad9e793ebb3befd5f2b70b860aedb94a7	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-alertes.bin
+pays	CM	Cameroun	2027-01-01
+fichier	CM	carte.mbtiles	89423872	d0ce291c742df8de4bffca4ffd039c8e29f618ce36e247702adeb6c664448378	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-carte.mbtiles
+fichier	CM	fond.mbtiles	86757376	a60364f0e31a1af8e0d6529d5611ef961d51749d966622112aca66044a511f4b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-fond.mbtiles
+fichier	CM	detail.mbtiles	331661312	f3170072ff3ae789f20e7d6d6b46f43ab0a57ae90b3934c2b45497d6ee2c2763	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-detail.mbtiles
+fichier	CM	courbes.mbtiles	39555072	57af56ab8dc7d7f40233e0c0a31a9421fa33dd197dbadf1208ab4a84215f7a5e	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-courbes.mbtiles
+fichier	CM	image.mbtiles	44331008	25532c9d711693f7fcf98d1503c6e0a6e2fc0f2e8a9386c5ab6a7f06e8bc20a5	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-image.mbtiles
+fichier	CM	reseau.sipk	92814757	806d6e2debabfe8b5adef36c7d5bbc6db8cc9bcc13b9720f061fe9e5b16a2239	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-reseau.sipk
+fichier	CM	lieux.bin	641732	d415fbe10f088657f0641574a8b4bb75910ba767f9398a4beabad071a5fbea70	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-lieux.bin
+fichier	CM	contraintes.bin	1029615	fc05fe57fc285dcff3c1c8824686c93667a46a95fd85d0a93ce144f52daf1ca7	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-contraintes.bin
+fichier	CM	alertes.bin	2674	b5be9b6ea0ec68a7be07d89e7776c776f7a59a1fd9ad8b3a4b0939060ebddeef	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-alertes.bin
