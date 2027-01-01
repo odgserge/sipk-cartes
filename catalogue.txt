@@ -1,5 +1,5 @@
 # SI-PK catalogue 1
-pays	BF	Burkina Faso	2026-12-31
+pays	BF	Burkina Faso	2027-01-02
 fichier	BF	carte.mbtiles	69451776	7367803156e4b4e388bb743b95338cbec7c349ad3a0168a9e35a4d4949a578d0	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BF-carte.mbtiles
 fichier	BF	fond.mbtiles	10215424	ee0c21cc2578bc7d1566462da19704747f0ce3eee668df0ae33693d708a47322	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BF-fond.mbtiles
 fichier	BF	detail.mbtiles	155820032	14cd994b498b52456f4658175d0c93c5e337524f600e1fc96131d4e229038ff5	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BF-detail.mbtiles
@@ -7,9 +7,9 @@ fichier	BF	courbes.mbtiles	4927488	feef0eb93d4a18eeaa47cff908dfe3f1527ea10251f25
 fichier	BF	image.mbtiles	13918208	d58599c2a32c403de4002c28ce22931895bba0f290a7ce0c713e8a494baafd5d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BF-image.mbtiles
 fichier	BF	reseau.sipk	85373586	a1c5bd4ad51c7c3f8f65292df13c92909f8de24c7d2f198b57538290c61aa2c8	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BF-reseau.sipk
 fichier	BF	lieux.bin	339712	c13ee8a3d7f449c86a03a3b6e46f1750f9fb034a9bbc763bb84c1b73905b1976	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BF-lieux.bin
-fichier	BF	contraintes.bin	569628	c7fd440f978ad81ebe0629238985147668a9b845533736e789967b7aa2bd716a	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BF-contraintes.bin
+fichier	BF	contraintes.bin	669733	0af3cb122715ecb7000b739d12f1b1fd2160695b690c99598130555017c78239	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BF-contraintes.bin
 fichier	BF	alertes.bin	6371	23e7999d9bc4971e7c9226c554b8bc2d24d56fe587906d705f7624fe2e9cf233	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BF-alertes.bin
-pays	GN	Guinée	2027-01-01
+pays	GN	Guinée	2027-01-02
 fichier	GN	carte.mbtiles	88379392	a1541ed8d585582a5550a291fece78c7e72cb4f49a8265c09b165f1f2650b589	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GN-carte.mbtiles
 fichier	GN	fond.mbtiles	21839872	4a0eb7bc27df72250f5b858501b0b24809e3666cd2a7e32571c330c8de9b78c4	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GN-fond.mbtiles
 fichier	GN	detail.mbtiles	82964480	27f1b6f292a5b4892b0c10d89dccab8d47cf1c96c4ab779806774b988110ecdf	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GN-detail.mbtiles
@@ -17,9 +17,9 @@ fichier	GN	courbes.mbtiles	20680704	eaa43df52e613188e03a2cff79d76145b5ab1bb5b1b6
 fichier	GN	image.mbtiles	29556736	e6614e02d78f6f29a3a52cdcce7cd86d76ee12d6399e42b2da951bab415d23af	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GN-image.mbtiles
 fichier	GN	reseau.sipk	108317810	a75353bb49335110be4b36d41499901ea7010493e61e60c87e607864453a8518	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GN-reseau.sipk
 fichier	GN	lieux.bin	301572	26c927e44c5731d9db064ffa994160dd2f6abd603f5e7ae45a2e0a593ec0e5b1	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GN-lieux.bin
-fichier	GN	contraintes.bin	302932	b5afbbe30663d21712476d2cfea1bd047b117e735bce86e8515f587680ab199f	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GN-contraintes.bin
+fichier	GN	contraintes.bin	342631	292e321c7a4ea9ebe0657449166b5c99a77c870f41e8b6b8fe6d09bb7a468b9a	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GN-contraintes.bin
 fichier	GN	alertes.bin	2852	61a4920781f680c0bb7df5a9f041e10d8ce5db9af3371f0d8418151cd9d8a4ea	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GN-alertes.bin
-pays	GA	Gabon	2027-01-01
+pays	GA	Gabon	2027-01-02
 fichier	GA	carte.mbtiles	25145344	da86501655454cabc848d9ba8032ba02285e7ecada796f271cf9635059714d7b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GA-carte.mbtiles
 fichier	GA	fond.mbtiles	19365888	42377c27ae79a128a7116185182d82dd7b17b02b253baa8062eb57706091928c	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GA-fond.mbtiles
 fichier	GA	detail.mbtiles	31895552	8d2fdb2156124d2370cc7275b76337e7e054a482b48d54d4752ee1c3fdb3744c	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GA-detail.mbtiles
@@ -27,9 +27,9 @@ fichier	GA	courbes.mbtiles	27136000	9b0a3bda5c26d982eba0f0e1eb6499b9816226e100b0
 fichier	GA	image.mbtiles	29618176	3c93e61e6ddc682edae7120d8d51167b6848e30b6ea1150c7b8b890f413e2362	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GA-image.mbtiles
 fichier	GA	reseau.sipk	16041607	8c15627108020919ac477d2b88480cb9bab1d1f88737665799bf51d384bea484	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GA-reseau.sipk
 fichier	GA	lieux.bin	85011	e730754533c2330e26ff89dcce7ed2e43e0ef417ec6075c25296c5880e9d864e	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GA-lieux.bin
-fichier	GA	contraintes.bin	626346	68eeba033e671f420edad7234d5d60f785c5ebb8536fd30d5865801f95c3db07	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GA-contraintes.bin
+fichier	GA	contraintes.bin	627135	6b37fa9ee574dd8045b8328bdc7788244886c7dafb7b3511b1be86aba325fc5d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GA-contraintes.bin
 fichier	GA	alertes.bin	2389	eef99ddec4bd89c5a6ab54b04ff9f8df6238d3ca98dbc78bf2ffb1d5264d2505	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GA-alertes.bin
-pays	LR	Liberia	2027-01-01
+pays	LR	Liberia	2027-01-02
 fichier	LR	carte.mbtiles	19791872	a3c2905459adc87f7292d799d408f4f595a34f5e49a2aae9be74b7bce142249e	https://github.com/odgserge/sipk-cartes/releases/download/cartes/LR-carte.mbtiles
 fichier	LR	fond.mbtiles	6627328	8969702302cf2e48210fb4ffbecb49d98c8dc03f75787742e08d7119a5b455f7	https://github.com/odgserge/sipk-cartes/releases/download/cartes/LR-fond.mbtiles
 fichier	LR	detail.mbtiles	21241856	46982490dd9031524cf6aa26542ed08a30eef19c8fff5b41d4d8ba306a19ddf4	https://github.com/odgserge/sipk-cartes/releases/download/cartes/LR-detail.mbtiles
@@ -37,9 +37,9 @@ fichier	LR	courbes.mbtiles	7598080	31870cbc6201ac3d6571daf0b0d0991280461751c95a5
 fichier	LR	image.mbtiles	10977280	0a0656ae7628ea41951a15382264a85a98894a4316592d0d0c6dbae032588116	https://github.com/odgserge/sipk-cartes/releases/download/cartes/LR-image.mbtiles
 fichier	LR	reseau.sipk	20899100	8891a4d6f5dd479e7667375c8f3eee5ee1676d3d83758ba1aff327fc33ddff2d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/LR-reseau.sipk
 fichier	LR	lieux.bin	267835	ed139ef311662f97348d8f0bee1a67a6dda5cf9f6d2f0abc19a2af5fac4d1ff8	https://github.com/odgserge/sipk-cartes/releases/download/cartes/LR-lieux.bin
-fichier	LR	contraintes.bin	82849	9c9e0d5b77ab4a79c5403d2c99402e8018a40a3fdd3ae13c40f068aa5bba33c4	https://github.com/odgserge/sipk-cartes/releases/download/cartes/LR-contraintes.bin
+fichier	LR	contraintes.bin	84011	a79ac9b74a3dbc8659b74a0dfd08b12f76ba5c6070f230ab3f6b948e8daf437e	https://github.com/odgserge/sipk-cartes/releases/download/cartes/LR-contraintes.bin
 fichier	LR	alertes.bin	1003	8e5f6cb3dc25291891d353ec0dd78b8ac9729dc41f5ad01779188a863a0ef9b9	https://github.com/odgserge/sipk-cartes/releases/download/cartes/LR-alertes.bin
-pays	SN	Sénégal	2027-01-01
+pays	SN	Sénégal	2027-01-02
 fichier	SN	carte.mbtiles	78053376	5aaf7c301a76b406f1c3764534a2143df50ba46f992f32ad29fb6a14fe8b75dd	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SN-carte.mbtiles
 fichier	SN	fond.mbtiles	10825728	934baa997d77ad2a24ecafaa37c21bb38f4efe4a7d6df0b0403707e2d1e27c83	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SN-fond.mbtiles
 fichier	SN	detail.mbtiles	89047040	7cb7a57efa1cabe0bbf4d4ce1849a026482fa98e240f757cb94c40f3446b7044	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SN-detail.mbtiles
@@ -47,9 +47,9 @@ fichier	SN	courbes.mbtiles	2306048	ce1f01393e2f7f53201da59a2c34b054cd1e00328153e
 fichier	SN	image.mbtiles	10092544	fdfdf3db8b41e4c0cafb113be491bb98b640fb9fa46a42f1f860ec860f6acdab	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SN-image.mbtiles
 fichier	SN	reseau.sipk	98713071	92968d3da8ab2143f44c2cb9d6068c30336b8fd373a983347068bb64f4999098	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SN-reseau.sipk
 fichier	SN	lieux.bin	417415	74d5190f61882dce173ad3c426121fe011d73b8e05d571640c6d3cc230d69eea	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SN-lieux.bin
-fichier	SN	contraintes.bin	934647	63e6ed74233ade554f1d9f319b957f29120b9a4c2a1ce353f9e053c8d543376a	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SN-contraintes.bin
+fichier	SN	contraintes.bin	971995	68b77a86d0362c6b130d0c981a055dc0ab6ac15f9987ee4c2ce865f86ca9c6e3	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SN-contraintes.bin
 fichier	SN	alertes.bin	8548	5a15a73610b85885433d4a1cf7a1788df0b583e08f4acb6cdd7a9ee1274d2196	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SN-alertes.bin
-pays	CG	Congo-Brazzaville	2027-01-01
+pays	CG	Congo-Brazzaville	2027-01-02
 fichier	CG	carte.mbtiles	20410368	9e60dbfb459f78be3128f858dea5cb99b617652797a3e041c706c598117efaf5	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CG-carte.mbtiles
 fichier	CG	fond.mbtiles	30687232	72e2680b78d30bfd73ba35f524b246dc1df417c1aec0818ab9eaeb17b6847d6f	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CG-fond.mbtiles
 fichier	CG	detail.mbtiles	43970560	1649ae7da8411f9d15ddfb30c1480f54f8c0b82aaf3180991eb3ad634601844d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CG-detail.mbtiles
@@ -57,9 +57,9 @@ fichier	CG	courbes.mbtiles	21798912	10f9f9def41de9f01934d77706fb38f141ae9b8a2108
 fichier	CG	image.mbtiles	28422144	77ff8afc8c033fd4a11ea761b5e0337826d3cef78e798124d3d47814f00a957e	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CG-image.mbtiles
 fichier	CG	reseau.sipk	14551892	f3fbc8114f5d9bccd5e7f8ca947591d585df386199903502828ad25d20624ac5	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CG-reseau.sipk
 fichier	CG	lieux.bin	102587	742dcc77e714c1f4bd841a19eead941e4bcf9109f193977ff25bbadbbeef1b06	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CG-lieux.bin
-fichier	CG	contraintes.bin	41173	cbc252748fd126f5ca8c32ed876df846cdf13f360b7a2df27d3452aef851cbbf	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CG-contraintes.bin
+fichier	CG	contraintes.bin	41922	60efaa724337fd8b4baefe54cd0ff8180da71606de3b105bd31343790fa6ac81	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CG-contraintes.bin
 fichier	CG	alertes.bin	1731	9280d7b046ae821cfc9e779491ee415dba85b8a808533f3b575e1c466c43b255	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CG-alertes.bin
-pays	ML	Mali	2027-01-01
+pays	ML	Mali	2027-01-02
 fichier	ML	carte.mbtiles	128274432	a2dc1eef5fb762e5f36ac63c94f52ee4a8aba03b7cf7b4eec9ce4b8f78a8ca2f	https://github.com/odgserge/sipk-cartes/releases/download/cartes/ML-carte.mbtiles
 fichier	ML	fond.mbtiles	54689792	498ee82cc0803cf597d4d64a2fa56bcd87d5c550edc4dd553d89f1a375e1a9e8	https://github.com/odgserge/sipk-cartes/releases/download/cartes/ML-fond.mbtiles
 fichier	ML	detail.mbtiles	192925696	1fca2f1c8e1854a45d4a00b68bb565455eca768876fb679734e535c25d057dff	https://github.com/odgserge/sipk-cartes/releases/download/cartes/ML-detail.mbtiles
@@ -67,9 +67,9 @@ fichier	ML	courbes.mbtiles	23863296	413b4c8cfa62ef1eec4681690623590abd2a94034de4
 fichier	ML	image.mbtiles	51302400	84369eb9eb6428ffbaccb8b18bc39c8aa49b36bbf9c19cc002d77e637defe8ae	https://github.com/odgserge/sipk-cartes/releases/download/cartes/ML-image.mbtiles
 fichier	ML	reseau.sipk	119039147	078bf1e0b4daba2e7bdd01324afe2e79bbf410c03b88c9c459fdc350ce4a263f	https://github.com/odgserge/sipk-cartes/releases/download/cartes/ML-reseau.sipk
 fichier	ML	lieux.bin	628004	d3d989750acc9c217e0b0d57da8a4635776680386370bac64d8ae09c6c672be3	https://github.com/odgserge/sipk-cartes/releases/download/cartes/ML-lieux.bin
-fichier	ML	contraintes.bin	3682194	15e3b434e09998c55e362081e9a6b5e5293c27e7995b7be2a1536d8e57b7b49a	https://github.com/odgserge/sipk-cartes/releases/download/cartes/ML-contraintes.bin
+fichier	ML	contraintes.bin	3829703	3849fc1f01df09ea7b264fabb6f79cf4aaaa0398bd0fbde4d4eeec3e68c4e136	https://github.com/odgserge/sipk-cartes/releases/download/cartes/ML-contraintes.bin
 fichier	ML	alertes.bin	5278	3239f93118b4d229b6152dc00137578ff43836722b2b4106c0c1141fb57efb8e	https://github.com/odgserge/sipk-cartes/releases/download/cartes/ML-alertes.bin
-pays	SL	Sierra Leone	2027-01-01
+pays	SL	Sierra Leone	2027-01-02
 fichier	SL	carte.mbtiles	26607616	43fdad8ce6136a62b3a67e417817531a74171b4d047da57dea9e20dbeb94d71b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SL-carte.mbtiles
 fichier	SL	fond.mbtiles	5746688	65fda9428df603a20ba166d100d04817cc4866e691ee6e6942260d221b6c3a52	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SL-fond.mbtiles
 fichier	SL	detail.mbtiles	28012544	d6e071a39979c1d683172c43c112fbfa9aa0ae88f67a938bd188de69b93670f9	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SL-detail.mbtiles
@@ -77,9 +77,9 @@ fichier	SL	courbes.mbtiles	6164480	1f26b9e225689b625b18c77c655574f234deecec44a8f
 fichier	SL	image.mbtiles	9125888	0eb26dcc4de9a7998baa0560342ea343c64961a58b72087d2df90e07c1650f55	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SL-image.mbtiles
 fichier	SL	reseau.sipk	34318629	e878b5e892f206aa2a729a6fba0a88dfcdcf2c113adc764bfb8a3ca1e6414fa8	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SL-reseau.sipk
 fichier	SL	lieux.bin	180322	698e9220de791a3692ae5946676b4f14b48850be74794139df25e2b9b344ec2d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SL-lieux.bin
-fichier	SL	contraintes.bin	59754	5e0193a080b8a2af9e4d84a9829d928526e31323f5b64d1b8d510f5ea3d5dbc8	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SL-contraintes.bin
+fichier	SL	contraintes.bin	62417	7372fc8a37f3f0eb577bc1c8727b4d9de5a3155aeb4266e6c6d72f4214cfd6eb	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SL-contraintes.bin
 fichier	SL	alertes.bin	483	10fd5473c05629c89e1bb4110f0225fd5354a3d9674ebc7d209fe092e41126f7	https://github.com/odgserge/sipk-cartes/releases/download/cartes/SL-alertes.bin
-pays	GW	Guinée-Bissau	2027-01-01
+pays	GW	Guinée-Bissau	2027-01-02
 fichier	GW	carte.mbtiles	11595776	1b1e1c269a42cb03fe9b72b1af2a687ae137f9b166730c67a0e30a6a3453fff3	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GW-carte.mbtiles
 fichier	GW	fond.mbtiles	3862528	2b0cb8df7a136f0f403dd981edf1fa3f3a447849047b997a27868459e1c532e3	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GW-fond.mbtiles
 fichier	GW	detail.mbtiles	12382208	2d35c86e27af535b2de2c2d53fb6362472ef239b1f2fa482b89f808df45f7920	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GW-detail.mbtiles
@@ -87,9 +87,9 @@ fichier	GW	courbes.mbtiles	786432	08af95da72f95ac2a1a9e67aa8b9fb8381272e61a37318
 fichier	GW	image.mbtiles	3129344	176028a64a4027968c11ea0146947a78472f00f29a15165478c9137efd67a0f2	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GW-image.mbtiles
 fichier	GW	reseau.sipk	9675909	326e702dc1c1035203dd2211d83cb7cf88f81d8838738383078e857190819350	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GW-reseau.sipk
 fichier	GW	lieux.bin	23695	72c57e9828878a6138129f834344e78e04eb36b45e63d93f8889a50c14e5423f	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GW-lieux.bin
-fichier	GW	contraintes.bin	200924	5abbc671ee613108dbc8c6014798f7b5922e1c4abd656788d63e65a7c774f95a	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GW-contraintes.bin
+fichier	GW	contraintes.bin	204433	e896675828af34a437805868d62162701e0226f40ebc183914b3754e93316555	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GW-contraintes.bin
 fichier	GW	alertes.bin	55	881cf8cb84c413b268cb863e5025f74c57937879ee6f4b96be9641bfdb614396	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GW-alertes.bin
-pays	GM	Gambie	2027-01-01
+pays	GM	Gambie	2027-01-02
 fichier	GM	carte.mbtiles	8519680	11deb1e5a36f64bc63c44405520dfc3cce5aafa2747de0bc4f3c49fc1bef8f0b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GM-carte.mbtiles
 fichier	GM	fond.mbtiles	1421312	69a9f28b92ddbcb2d25bcb4b1a0c5c3cf539c9a463484c7b2502744c8784a237	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GM-fond.mbtiles
 fichier	GM	detail.mbtiles	10940416	696c3adf6786511c7d42ac1d60c83488f0cae2a1858d5c030e0c8df584e67e36	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GM-detail.mbtiles
@@ -97,9 +97,9 @@ fichier	GM	courbes.mbtiles	135168	4d253e6ca8b57265c670ac2b4ba389586fcfd6314cda23
 fichier	GM	image.mbtiles	933888	0bab3fe7b944d60a8ee5bf15143de85ddc1e3629a652a211db5058e598cb6e6b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GM-image.mbtiles
 fichier	GM	reseau.sipk	10952967	86c18cec09a5a8918a715797f663367a74a7764795989235113013bab0577374	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GM-reseau.sipk
 fichier	GM	lieux.bin	49312	c5354adb8e48e7593fd8027e2c34de531115d9de921d95def275c1db28081598	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GM-lieux.bin
-fichier	GM	contraintes.bin	169664	07fd359016977c80d4b9884051598d0ad27e1ca2972c108626c7ddbb4fb672e5	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GM-contraintes.bin
+fichier	GM	contraintes.bin	172130	eeb49f281d4d7dd8bda39d7979d7dbf442fbc36e31f452b038523da7d6280ed3	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GM-contraintes.bin
 fichier	GM	alertes.bin	55	cc0eea94a14bb9238aa629a088bba212b03a26a4011615ec86beb9fab10ca3c0	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GM-alertes.bin
-pays	TG	Togo	2027-01-01
+pays	TG	Togo	2027-01-02
 fichier	TG	carte.mbtiles	27422720	2f150a6ba7b0956d056d61f67cc2032a4b99876aa85b36457e9b6ccef8a36206	https://github.com/odgserge/sipk-cartes/releases/download/cartes/TG-carte.mbtiles
 fichier	TG	fond.mbtiles	4472832	e4b3b47762155dfc3ec552168476805513e770c6b0f3bc53793edefd8a4eaf44	https://github.com/odgserge/sipk-cartes/releases/download/cartes/TG-fond.mbtiles
 fichier	TG	detail.mbtiles	45920256	0c51022bf97c8469c1aff1022039d638971fc87546440c3af1b5d3cfe586c022	https://github.com/odgserge/sipk-cartes/releases/download/cartes/TG-detail.mbtiles
@@ -107,9 +107,9 @@ fichier	TG	courbes.mbtiles	2797568	f7c8f1b2da345a216aa7cf8127af3cf20315ca0740098
 fichier	TG	image.mbtiles	4702208	34c6a84dd0339081a359bb96c6f88deef9408e5974bdf6444dea21bb7fe75e2f	https://github.com/odgserge/sipk-cartes/releases/download/cartes/TG-image.mbtiles
 fichier	TG	reseau.sipk	42356830	4df0d9fd9f2c8980bbb5d428f347bcdc9cb85dbc7dd8e9bd7833150612fa5ba8	https://github.com/odgserge/sipk-cartes/releases/download/cartes/TG-reseau.sipk
 fichier	TG	lieux.bin	335641	c225da5ef83a03ad1ea9c51b7301cc851f604fb96209eab94287a276e9dcb1b6	https://github.com/odgserge/sipk-cartes/releases/download/cartes/TG-lieux.bin
-fichier	TG	contraintes.bin	410011	c461ed9aa1aa62471b53f24f618ec1be856e71ea58bfa7ab7261e8cd452d302f	https://github.com/odgserge/sipk-cartes/releases/download/cartes/TG-contraintes.bin
+fichier	TG	contraintes.bin	414801	6409cc32f16e5cd4cb9dae8980a43e9712e600cf5a456a4dfd4e79359b0ab369	https://github.com/odgserge/sipk-cartes/releases/download/cartes/TG-contraintes.bin
 fichier	TG	alertes.bin	5544	526b95a5d982f16773c4bebc0b3db6412b788b6f376b8c16dc8fc83dde91d472	https://github.com/odgserge/sipk-cartes/releases/download/cartes/TG-alertes.bin
-pays	BJ	Bénin	2027-01-01
+pays	BJ	Bénin	2027-01-02
 fichier	BJ	carte.mbtiles	28516352	75ee8c2b68a0478e094d3f272dcdafce46a30f34e40cf607bec3011252d3dd67	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BJ-carte.mbtiles
 fichier	BJ	fond.mbtiles	5304320	7eb3f572e7f81dadbc6abd9c4086ca9db88615b262eaf2b5993cbf1349042c8c	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BJ-fond.mbtiles
 fichier	BJ	detail.mbtiles	62963712	108905cbbae6e30a3f166d0ca6de8f1eebd938df00ff581901189808798455c0	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BJ-detail.mbtiles
@@ -117,9 +117,9 @@ fichier	BJ	courbes.mbtiles	3444736	b75e98d9c23a45d28fe34264c2ce2d5f0c3b5c99423a8
 fichier	BJ	image.mbtiles	8720384	514bb7ece4c8f75e2de8ef9d2b62baca37b2952d84b45576e566229bde652786	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BJ-image.mbtiles
 fichier	BJ	reseau.sipk	34137431	5d3da3de7c99c9af8263b62579e35e66eebf70412d8f6464bbc7c2f57a08778b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BJ-reseau.sipk
 fichier	BJ	lieux.bin	424679	9aae01bb06a686e870fa4fdb8e841f9ed4205405a7eda8d2b1aeaa8a396d5e37	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BJ-lieux.bin
-fichier	BJ	contraintes.bin	2244238	a07f67b74d9358d3252a44e2c222cc7436d31e6a72dbd7a0743a8ec97b5bdcdc	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BJ-contraintes.bin
+fichier	BJ	contraintes.bin	2258898	f8d529a13936d104a5fa840d044e95a3aa5bc212144622f304b2467308ea1899	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BJ-contraintes.bin
 fichier	BJ	alertes.bin	4570	ee352f99af73e83c3d5930eabf4f7933d5248224f80d90bbb3941c3be646f32b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/BJ-alertes.bin
-pays	GH	Ghana	2027-01-01
+pays	GH	Ghana	2027-01-02
 fichier	GH	carte.mbtiles	62267392	60b4cf3a92964bac1adf5b98fa40c073f155178dad6a363e47b53af926b405c6	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GH-carte.mbtiles
 fichier	GH	fond.mbtiles	12836864	f4b081c3c608a619d3aa3a16937f57b202a5455e4814a250767da72321086102	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GH-fond.mbtiles
 fichier	GH	detail.mbtiles	152379392	02fbfbf5e5956190c393356676110eacb93874f609de3317b4d8e2ce9c0a3b29	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GH-detail.mbtiles
@@ -127,9 +127,9 @@ fichier	GH	courbes.mbtiles	10227712	d4f657c8122432cb5f581a06d194755e064a1d609032
 fichier	GH	image.mbtiles	17387520	f27379bd53ef69c6d7562cfcbddfd0753a6803c24fc42128e2e38579c0d55c9d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GH-image.mbtiles
 fichier	GH	reseau.sipk	86834557	93067a59604e2147904975b56eb2b86e9ae26b09badefe8de191c89710af3e8b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GH-reseau.sipk
 fichier	GH	lieux.bin	613813	ab9ac31f16f6586ad42fcdc62449dc829cc17580a3c0c58ca25f27b7ab0db31f	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GH-lieux.bin
-fichier	GH	contraintes.bin	723085	62d7d5ddb8ac5f0eb7923e56c03adc06aed9a631e0e54ed96b811e41bba4b512	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GH-contraintes.bin
+fichier	GH	contraintes.bin	731640	b6859dce9aee155f553eb3381568195d6a682a6eeb01b082826444a5edfbef3e	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GH-contraintes.bin
 fichier	GH	alertes.bin	15723	ec4e89893bc0baa22ce7e908ab620af769d3688fe504f47b45ed10ec16277a63	https://github.com/odgserge/sipk-cartes/releases/download/cartes/GH-alertes.bin
-pays	CD	Congo-Kinshasa	2027-01-01
+pays	CD	Congo-Kinshasa	2027-01-02
 fichier	CD	carte.mbtiles	232144896	cd2b01a96ab2d72cff0f5c9e1a2ad560f15baec2d9bad81e7f3a2cc58a7bfaf0	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-carte.mbtiles
 fichier	CD	fond.mbtiles	183611392	9f43f0e0a559312e788b95ce144b0d95ca9ee6e10726075e5b2ec4ca668d2d63	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-fond.mbtiles
 fichier	CD	detail.mbtiles	491507712	fab846940e8fcef9c5930c4697016e48d48ea0814ce84eb48588f533755988a5	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-detail.mbtiles
@@ -137,9 +137,9 @@ fichier	CD	courbes.mbtiles	153112576	dc62b51589b4b70f9be29d0612d24d5a68637ba65f0
 fichier	CD	image.mbtiles	203911168	90fa3c5594a6d4688dd7f19e4fb39e42b8f7ec2a620d66785bb790de9b656689	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-image.mbtiles
 fichier	CD	reseau.sipk	217590477	1ad984d3bb9ec82b3f31887e58ea307d5d4563e642402aace67ffd50b9a81fb7	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-reseau.sipk
 fichier	CD	lieux.bin	651759	040d1e99cc7f77dde52b15a39861ccf989596866ac60c3a18f8496bf6d34b390	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-lieux.bin
-fichier	CD	contraintes.bin	1552884	c445a3a09e05826334cba09f920635aaf661e334831a961c28cfa2e0968d20fa	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-contraintes.bin
+fichier	CD	contraintes.bin	1660873	56cebd08108b8e34ab7fbe84d7b88d7ebf15fb318a80d125693a51de3f1b55d7	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-contraintes.bin
 fichier	CD	alertes.bin	13626	7a5affba4fb8c3e91bfafbedaf3e73e85b9ae3d41a61b374a6b5f2dbe008b45d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CD-alertes.bin
-pays	MR	Mauritanie	2027-01-01
+pays	MR	Mauritanie	2027-01-02
 fichier	MR	carte.mbtiles	34357248	95c05ab2a54d978728efeae2b98ce60e618b7bd6981b041d4d804508f071f3b0	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-carte.mbtiles
 fichier	MR	fond.mbtiles	15941632	c7c8747bae705c712175ac690716cd958330d524d8703b1865d292dd7967c3f2	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-fond.mbtiles
 fichier	MR	detail.mbtiles	49897472	89c84a375e460d23bd4bf97c1532cc7e5090c14878ebe151852886e85d131e11	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-detail.mbtiles
@@ -147,9 +147,9 @@ fichier	MR	courbes.mbtiles	18399232	278b30b59ebe6a12dfe2772dd6b3fea76ff95a996df6
 fichier	MR	image.mbtiles	34852864	0bb802054fe1af703611c49bd0d6df1a61d6b939f6a1c9eba6468a8155ba0904	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-image.mbtiles
 fichier	MR	reseau.sipk	16983254	779a327bd533b3c602ec67901c63dbef1132a6b803aac9228d4d6957b5081809	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-reseau.sipk
 fichier	MR	lieux.bin	136890	862bc53c6231d73139f2d27fa36ef28e52b5881c347d7fd80c1f4f45f3aa8b7d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-lieux.bin
-fichier	MR	contraintes.bin	967837	a397c54e02ac4fc05670c3e365eaf410cce180425a4085e55dd8e25773208a87	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-contraintes.bin
+fichier	MR	contraintes.bin	985684	2087d2cb5f657faba2ceeede58438b7da870833df4faa1a5dd7afc471cc441d6	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-contraintes.bin
 fichier	MR	alertes.bin	892	31f3ef2adb193315dce8d558010f7ff6c2bbd12388e8782dded4cf97d76af795	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-alertes.bin
-pays	NE	Niger	2027-01-01
+pays	NE	Niger	2027-01-02
 fichier	NE	carte.mbtiles	71000064	d5a455d3814202e05d2337a75655b1a22f803c20dc838267e20ef40638d0bfa0	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-carte.mbtiles
 fichier	NE	fond.mbtiles	28880896	6119ccad7a67dbb4dd844d0da302d0b3b57ebeec4d0342e594f5a54e1c43e9be	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-fond.mbtiles
 fichier	NE	detail.mbtiles	120836096	9997d8af8f7e122cadb9330732b93e37d4653ca46f241865f558439142d0e07d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-detail.mbtiles
@@ -157,9 +157,9 @@ fichier	NE	courbes.mbtiles	28839936	65564a279f9a08d21079f3733c7ca6dbe94534e99cfa
 fichier	NE	image.mbtiles	44941312	890b05499af116ae7619f024c5e418a3be4b7ba32696c29f0bcad6920ce7e5c9	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-image.mbtiles
 fichier	NE	reseau.sipk	62206717	ae78342d2c4014e50640e2d42cbffe3b7e03c0fa4ea8f4ab86635607b8ebca7b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-reseau.sipk
 fichier	NE	lieux.bin	415926	d893dafcb7235f71a50d351dd4af6e9c61b808e8576cd12987b84360e169f9f3	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-lieux.bin
-fichier	NE	contraintes.bin	1788101	70ec266ab6493f8e6aa3d4f212fd0d93641988e12d041e5c6be7e5e7211c2f43	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-contraintes.bin
+fichier	NE	contraintes.bin	1853214	2e86eb605588fde8120463cad7bbfda20d349cbc2f424a6bf9aed47a93daf798	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-contraintes.bin
 fichier	NE	alertes.bin	2598	efb79f9334830af2e64307aef3d920aad9e793ebb3befd5f2b70b860aedb94a7	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-alertes.bin
-pays	CM	Cameroun	2027-01-01
+pays	CM	Cameroun	2027-01-02
 fichier	CM	carte.mbtiles	89423872	d0ce291c742df8de4bffca4ffd039c8e29f618ce36e247702adeb6c664448378	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-carte.mbtiles
 fichier	CM	fond.mbtiles	86757376	a60364f0e31a1af8e0d6529d5611ef961d51749d966622112aca66044a511f4b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-fond.mbtiles
 fichier	CM	detail.mbtiles	331661312	f3170072ff3ae789f20e7d6d6b46f43ab0a57ae90b3934c2b45497d6ee2c2763	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-detail.mbtiles
@@ -167,5 +167,5 @@ fichier	CM	courbes.mbtiles	39555072	57af56ab8dc7d7f40233e0c0a31a9421fa33dd197dba
 fichier	CM	image.mbtiles	44331008	25532c9d711693f7fcf98d1503c6e0a6e2fc0f2e8a9386c5ab6a7f06e8bc20a5	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-image.mbtiles
 fichier	CM	reseau.sipk	92814757	806d6e2debabfe8b5adef36c7d5bbc6db8cc9bcc13b9720f061fe9e5b16a2239	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-reseau.sipk
 fichier	CM	lieux.bin	641732	d415fbe10f088657f0641574a8b4bb75910ba767f9398a4beabad071a5fbea70	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-lieux.bin
-fichier	CM	contraintes.bin	1029615	fc05fe57fc285dcff3c1c8824686c93667a46a95fd85d0a93ce144f52daf1ca7	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-contraintes.bin
+fichier	CM	contraintes.bin	1041315	9fae000f364355bf320b2b6fdb149157fc1ea55422b778a018d740618b2f71f8	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-contraintes.bin
 fichier	CM	alertes.bin	2674	b5be9b6ea0ec68a7be07d89e7776c776f7a59a1fd9ad8b3a4b0939060ebddeef	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-alertes.bin
