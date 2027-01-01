@@ -149,3 +149,13 @@ fichier	MR	reseau.sipk	16983254	779a327bd533b3c602ec67901c63dbef1132a6b803aac922
 fichier	MR	lieux.bin	136890	862bc53c6231d73139f2d27fa36ef28e52b5881c347d7fd80c1f4f45f3aa8b7d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-lieux.bin
 fichier	MR	contraintes.bin	967837	a397c54e02ac4fc05670c3e365eaf410cce180425a4085e55dd8e25773208a87	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-contraintes.bin
 fichier	MR	alertes.bin	892	31f3ef2adb193315dce8d558010f7ff6c2bbd12388e8782dded4cf97d76af795	https://github.com/odgserge/sipk-cartes/releases/download/cartes/MR-alertes.bin
+pays	NE	Niger	2027-01-01
+fichier	NE	carte.mbtiles	71000064	d5a455d3814202e05d2337a75655b1a22f803c20dc838267e20ef40638d0bfa0	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-carte.mbtiles
+fichier	NE	fond.mbtiles	28880896	6119ccad7a67dbb4dd844d0da302d0b3b57ebeec4d0342e594f5a54e1c43e9be	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-fond.mbtiles
+fichier	NE	detail.mbtiles	120836096	9997d8af8f7e122cadb9330732b93e37d4653ca46f241865f558439142d0e07d	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-detail.mbtiles
+fichier	NE	courbes.mbtiles	28839936	65564a279f9a08d21079f3733c7ca6dbe94534e99cfaadd5849d9faa7b8e38bd	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-courbes.mbtiles
+fichier	NE	image.mbtiles	44941312	890b05499af116ae7619f024c5e418a3be4b7ba32696c29f0bcad6920ce7e5c9	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-image.mbtiles
+fichier	NE	reseau.sipk	62206717	ae78342d2c4014e50640e2d42cbffe3b7e03c0fa4ea8f4ab86635607b8ebca7b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-reseau.sipk
+fichier	NE	lieux.bin	415926	d893dafcb7235f71a50d351dd4af6e9c61b808e8576cd12987b84360e169f9f3	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-lieux.bin
+fichier	NE	contraintes.bin	1788101	70ec266ab6493f8e6aa3d4f212fd0d93641988e12d041e5c6be7e5e7211c2f43	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-contraintes.bin
+fichier	NE	alertes.bin	2598	efb79f9334830af2e64307aef3d920aad9e793ebb3befd5f2b70b860aedb94a7	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NE-alertes.bin
