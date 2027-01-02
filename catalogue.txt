@@ -169,3 +169,13 @@ fichier	CM	reseau.sipk	92814757	806d6e2debabfe8b5adef36c7d5bbc6db8cc9bcc13b9720f
 fichier	CM	lieux.bin	641732	d415fbe10f088657f0641574a8b4bb75910ba767f9398a4beabad071a5fbea70	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-lieux.bin
 fichier	CM	contraintes.bin	1041315	9fae000f364355bf320b2b6fdb149157fc1ea55422b778a018d740618b2f71f8	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-contraintes.bin
 fichier	CM	alertes.bin	2674	b5be9b6ea0ec68a7be07d89e7776c776f7a59a1fd9ad8b3a4b0939060ebddeef	https://github.com/odgserge/sipk-cartes/releases/download/cartes/CM-alertes.bin
+pays	NG	Nigeria	2027-01-01
+fichier	NG	carte.mbtiles	307970048	fef9114a1ce7f44167241928c68d9b112e5a187635c14f18947586a8a6fdd3ae	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NG-carte.mbtiles
+fichier	NG	fond.mbtiles	49041408	c414f0bf1040491bca3d826ba00d76004eea01a41ef7663d2b20fbab3d1aeaf1	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NG-fond.mbtiles
+fichier	NG	detail.mbtiles	690610176	6f0bbb40d0cb15403bc9195eb0cb5e0fc7d2266e80b68344def275cae760192a	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NG-detail.mbtiles
+fichier	NG	courbes.mbtiles	35905536	f0196c31d71362f4d6ab56d026980ca131ee75c440f552bd4db8bc9358e7958b	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NG-courbes.mbtiles
+fichier	NG	image.mbtiles	59027456	fdab5077959f29304fa377b095f375acaa5467ebc2a3a9933ab6db687e04b90e	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NG-image.mbtiles
+fichier	NG	reseau.sipk	441750950	af410aa6f014825b79170179eae2005198026f19881dfdfe6242027fdbda3472	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NG-reseau.sipk
+fichier	NG	lieux.bin	720473	f3863b4bf719e6798566f7f0e14d70714202841dad9db70a507cd2a506152834	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NG-lieux.bin
+fichier	NG	contraintes.bin	2247787	5ae9e5431768fa1f7a1a2b6ee4341413ec912e0c5abeb772e2c680ab51997d54	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NG-contraintes.bin
+fichier	NG	alertes.bin	15898	229a5bb861230270e9f4d00daea8cbe1108d8fa7e90d7ce9939f263c5ad6ddf9	https://github.com/odgserge/sipk-cartes/releases/download/cartes/NG-alertes.bin
